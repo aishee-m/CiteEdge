@@ -1,0 +1,14 @@
+#cluster_name: hdbscan
+#min_citations_full_clusters: 100
+#distance_metric: "cosine"
+#quantile_cluster: 0.05
+#batch_size: 500
+#cluster_args:
+#  min_cluster_size: 3
+cluster_name: kmeans
+min_citations_full_clusters: 100
+distance_metric: "euclidean"
+quantile_cluster: 0.05
+batch_size: 500
+cluster_args:
+  n_clusters: 5

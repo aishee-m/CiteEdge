@@ -1,0 +1,7 @@
+batch_size: 10000
+retrieval:
+  k_values: [1, 5, 10, 20, 100, 1000]
+  use_ndcg: true
+  use_map: true
+  use_recall: true
+  use_precision: true

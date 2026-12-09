@@ -1,0 +1,7 @@
+embed:
+  model: parasail-ai/GritLM-7B-vllm  # intfloat/e5-mistral-7b-instruct
+  port: 8001
+  embedding_ctx_length: 32700
+  device_id: 1
+  max_batch_size: 4000
+  model_alias: grit

@@ -1,0 +1,15 @@
+collection:
+  n_papers: 10000
+  n_paper_per_common_word: 500
+  n_trials: 5
+  min_context: 50
+centroid_indexer:
+  batch_size: 1000
+  doc_weight: 0.
+retriever:
+  max_units: 500
+  gamma: 0.1
+  lambda_: 0.1
+  emb_weight: -1
+  base_weight: 0.9
+  min_weight: 0.1

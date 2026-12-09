@@ -1,0 +1,7 @@
+k: 3
+n_trials: 5
+bleu_threshold: 0.7
+limit: 200
+corpus: s2orc
+
+# arguments to dataset/corpus/process_dataset

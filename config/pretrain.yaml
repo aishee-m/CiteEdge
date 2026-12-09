@@ -1,0 +1,17 @@
+citeedge:
+  model: allenai/scibert_scivocab_uncased
+  n_clusters: 5
+  min_ctx: 100
+  loss_offset: 3
+  scale: 2
+  pad_scale: 0.01
+  max_cluster_size: 100
+  sample_ratio: 0.5
+training:
+  per_device_train_batch_size: 16
+  num_train_epochs: 1
+  max_steps: 10
+  learning_rate: 2.e-4
+  logging_steps: 2 #500
+  save_steps: 1000
+  report_to: none
